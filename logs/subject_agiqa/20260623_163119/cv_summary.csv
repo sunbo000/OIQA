@@ -1,0 +1,2 @@
+session,best_epoch,best_quality_srcc,best_quality_plcc,best_final_srcc,best_final_plcc
+fold_0,11.0,0.8345684777974429,0.8667714790718013,0.8345684777974429,0.8667714790718013

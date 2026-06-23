@@ -1,0 +1,1 @@
+time=2026-06-22T17:14:23 event=session_start session=fold_3 train_csv=datasets/cv_folds/2023_cqupt_subjects/fold_3/agiqa_2023_cqupt_train.csv val_csv=datasets/cv_folds/2023_cqupt_subjects/fold_3/agiqa_2023_cqupt_test.csv region_mode=owlvit owlvit_threshold=0.03 box_expand=0.08 mask_mix=0.7 dropout=0.2 weight_decay=0.01 early_stop_patience=5 best_metric=srcc
